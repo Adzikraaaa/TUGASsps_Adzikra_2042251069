@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+rust_core/target/
+keluaran/
+.pytest_cache/
+*.aux
+*.log
+*.out
+*.toc

@@ -1,0 +1,10 @@
+[package]
+name = "enose_core"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# sengaja tanpa dependensi eksternal agar dapat dibangun offline
+
+[profile.release]
+opt-level = 3

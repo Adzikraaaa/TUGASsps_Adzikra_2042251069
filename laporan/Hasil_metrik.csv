@@ -1,0 +1,298 @@
+﻿paket,komponen_rubrik,metode,metrik,nilai,ci95_bawah,ci95_atas,n,catatan
+P6,Analisis data awal,cek integritas,berkas dibaca / total berkas,419.0,,,419,berkas terlalu pendek (<545 baris) dibuang: 0
+P6,Analisis data awal,panjang rekaman,baris median (harapan ~1450 pada 1 Hz),1454.0,,,419,"min=1451, maks=1468"
+P6,Analisis data awal,nilai < -1000 (sentinel galat),jumlah titik sentinel,107418.0,,,23765586,
+P6,Analisis data awal,menumpuk di batas atas ADC,jumlah titik saturasi,391342.0,,,23765586,kanal bersaturasi: 1
+P6,Analisis data awal,cek integritas,porsi nilai tepat 0 (clipping dasar),0.00019832196542140973,,,23765586,
+P6,Analisis data awal,"Hampel w=9,k=6,lantai 1",spike per 1000 titik (setelah sentinel/saturasi dibuang),5.4742601339600885,,,23765586,
+P6,Analisis data awal,saturasi ≥20% jendela injeksi pada >5% berkas,kanal sensor dibuang (dari 39),1.0,,,39,kolom (indeks 0-38): [37]; pasangan berkas×kanal saturasi tersisa diimputasi: 0
+P6,Validasi,silhouette bahan anqi (batch A),silhouette rata-rata kelas,0.19935774619811877,,,15,
+P6,Validasi,silhouette bahan ben (batch A),silhouette rata-rata kelas,0.2993450642097085,,,15,
+P6,Validasi,silhouette bahan bingtong (batch A),silhouette rata-rata kelas,0.2582207818418322,,,15,
+P6,Validasi,silhouette bahan jiaben (batch A),silhouette rata-rata kelas,0.3015780439158947,,,15,
+P6,Validasi,silhouette bahan jiaquan (batch A),silhouette rata-rata kelas,-0.09722185019731304,,,15,
+P6,Validasi,silhouette bahan silvyixi (batch A),silhouette rata-rata kelas,0.2655742583607767,,,15,
+P6,Validasi,silhouette bahan siqingfunan (batch A),silhouette rata-rata kelas,0.1161198565673429,,,15,
+P6,Validasi,silhouette bahan yibingcun (batch A),silhouette rata-rata kelas,0.359291808276199,,,15,
+P6,Validasi,silhouette bahan yichun (batch A),silhouette rata-rata kelas,0.040997847341240165,,,15,
+P6,Validasi,silhouette bahan yiquan (batch A),silhouette rata-rata kelas,0.41029218919671606,,,15,
+P6,Validasi,silhouette bahan yisuan (batch A),silhouette rata-rata kelas,0.14971644869481832,,,15,
+P6,Validasi,silhouette bahan yisuanyizhi (batch A),silhouette rata-rata kelas,0.4287079940112913,,,14,
+P6,Validasi,silhouette bahan zhengdingan (batch A),silhouette rata-rata kelas,0.5330983138027598,,,15,
+P6,Validasi,silhouette bahan zhengjiwan (batch A),silhouette rata-rata kelas,0.41501881210708397,,,15,
+P6,Validasi,tanpa koreksi | acuan silhouette tinggi (zhengdingan),akurasi bahan non-acuan (latih A → uji B),0.26153846153846155,0.1435897435897436,0.39499999999999935,195,F1-makro=0.194; silhouette bahan lintas-batch=0.072; silhouette-batch=0.310 (→0 = batch tercampur)
+P6,Validasi,z-skor per batch (tanpa acuan) | acuan silhouette tinggi (zhengdingan),akurasi bahan non-acuan (latih A → uji B),0.5435897435897435,0.39999999999999997,0.6923076923076923,195,F1-makro=0.473; silhouette bahan lintas-batch=0.142; silhouette-batch=0.008 (→0 = batch tercampur)
+P6,Validasi,rasio acuan (gain per sensor) | acuan silhouette tinggi (zhengdingan),akurasi bahan non-acuan (latih A → uji B),0.3076923076923077,0.18974358974358974,0.4410256410256411,195,F1-makro=0.232; silhouette bahan lintas-batch=0.089; silhouette-batch=0.161 (→0 = batch tercampur)
+P6,Validasi,standardisasi acuan (rerata+SD) | acuan silhouette tinggi (zhengdingan),akurasi bahan non-acuan (latih A → uji B),0.5076923076923077,0.36410256410256414,0.6512820512820513,195,F1-makro=0.459; silhouette bahan lintas-batch=0.138; silhouette-batch=0.077 (→0 = batch tercampur)
+P6,Validasi,regresi acuan (gain+offset) | acuan silhouette tinggi (zhengdingan),akurasi bahan non-acuan (latih A → uji B),0.035897435897435895,0.0,0.0923076923076923,195,F1-makro=0.039; silhouette bahan lintas-batch=0.022; silhouette-batch=0.252 (→0 = batch tercampur)
+P6,Validasi,tanpa koreksi | acuan silhouette rendah (jiaquan),akurasi bahan non-acuan (latih A → uji B),0.22564102564102564,0.1076923076923077,0.35384615384615387,195,F1-makro=0.154; silhouette bahan lintas-batch=0.071; silhouette-batch=0.302 (→0 = batch tercampur)
+P6,Validasi,z-skor per batch (tanpa acuan) | acuan silhouette rendah (jiaquan),akurasi bahan non-acuan (latih A → uji B),0.5794871794871795,0.4410256410256411,0.7128205128205128,195,F1-makro=0.501; silhouette bahan lintas-batch=0.135; silhouette-batch=0.008 (→0 = batch tercampur)
+P6,Validasi,rasio acuan (gain per sensor) | acuan silhouette rendah (jiaquan),akurasi bahan non-acuan (latih A → uji B),0.3435897435897436,0.20512820512820512,0.4873076923076917,195,F1-makro=0.294; silhouette bahan lintas-batch=0.086; silhouette-batch=0.151 (→0 = batch tercampur)
+P6,Validasi,standardisasi acuan (rerata+SD) | acuan silhouette rendah (jiaquan),akurasi bahan non-acuan (latih A → uji B),0.39487179487179486,0.2614102564102564,0.5384615384615384,195,F1-makro=0.358; silhouette bahan lintas-batch=0.097; silhouette-batch=0.069 (→0 = batch tercampur)
+P6,Validasi,regresi acuan (gain+offset) | acuan silhouette rendah (jiaquan),akurasi bahan non-acuan (latih A → uji B),0.12307692307692308,0.035897435897435895,0.23076923076923073,195,F1-makro=0.056; silhouette bahan lintas-batch=0.059; silhouette-batch=0.209 (→0 = batch tercampur)
+P6,Validasi,sapuan 14 acuan: rasio acuan (gain per sensor),"Spearman(silhouette acuan, akurasi koreksi)",-0.12761283849736174,,,14,rata-rata akurasi=0.287; min=0.108; maks=0.415
+P6,Validasi,sapuan 14 acuan: standardisasi acuan (rerata+SD),"Spearman(silhouette acuan, akurasi koreksi)",0.09240929684291713,,,14,rata-rata akurasi=0.358; min=0.159; maks=0.667
+P6,Validasi,sapuan 14 acuan: regresi acuan (gain+offset),"Spearman(silhouette acuan, akurasi koreksi)",-0.37142857142857144,,,14,rata-rata akurasi=0.245; min=0.036; maks=0.682
+P6,Validasi,"tanpa koreksi, semua 14 bahan",akurasi (latih A → uji B),0.24285714285714285,0.1285714285714286,0.3620238095238089,210,
+P6,Validasi,"dalam-batch A (acak 5-lipatan; ulangan bocor, hanya pembanding)",akurasi,0.9857142857142858,0.976190476190476,0.9952380952380953,5,
+P8,Analisis data awal,cek skema 40 berkas,berkas dengan skema menyimpang (label hilang/ditukar nama),4.0,,,40,Mango/nir: kolom 'level' diganti 'label' | Strawberry/nir: tanpa kolom label | Strawberry: 20 label NIR diimputasi dari label gas terdekat (unit sama) | Carrot/mq4: tanpa kolom label
+P8,Analisis data awal,selang antar-sampel gas,"median selang (detik, antar produk)",69.0,,,10,
+P8,Analisis data awal,selang antar-sampel gas,persentil-95 selang (detik),95358.04999999999,,,10,
+P8,Analisis data awal,cek integritas,nilai tak valid (≤0/NaN) di semua kanal,19.0,,,967,
+P8,Analisis data awal,segmentasi+interpolasi,baris NIR tersedia / baris terfusi (kanal gas terinterpolasi),967.0,,,1033,dari 1033 baris NIR; baris di luar rentang waktu gas dibuang (tanpa ekstrapolasi)
+P8,Validasi,Apple: MOS saja (3) + ExtraTrees,akurasi seimbang (leave-one-unit-out),0.6242547425474254,,,10,akurasi=0.915; F1-makro=0.650; unit=10; kelas=2; prevalensi mayoritas=0.92
+P8,Validasi,Apple: NIR saja (6) + ExtraTrees,akurasi seimbang (leave-one-unit-out),0.5336043360433604,,,10,akurasi=0.888; F1-makro=0.539; unit=10; kelas=2; prevalensi mayoritas=0.92
+P8,Validasi,Apple: Fusi MOS+NIR (9) + ExtraTrees,akurasi seimbang (leave-one-unit-out),0.6593495934959349,,,10,akurasi=0.933; F1-makro=0.704; unit=10; kelas=2; prevalensi mayoritas=0.92
+P8,Validasi,Apple: Fusi + bentuk NIR (15) + ExtraTrees,akurasi seimbang (leave-one-unit-out),0.6291327913279132,,,10,akurasi=0.924; F1-makro=0.665; unit=10; kelas=2; prevalensi mayoritas=0.92
+P8,Validasi,Banana: MOS saja (3) + ExtraTrees,akurasi seimbang (leave-one-unit-out),0.9140746934225196,,,10,akurasi=0.952; F1-makro=0.927; unit=10; kelas=3; prevalensi mayoritas=0.48
+P8,Validasi,Banana: NIR saja (6) + ExtraTrees,akurasi seimbang (leave-one-unit-out),0.6966694537346712,,,10,akurasi=0.744; F1-makro=0.699; unit=10; kelas=3; prevalensi mayoritas=0.48
+P8,Validasi,Banana: Fusi MOS+NIR (9) + ExtraTrees,akurasi seimbang (leave-one-unit-out),0.8518255295429208,,,10,akurasi=0.881; F1-makro=0.854; unit=10; kelas=3; prevalensi mayoritas=0.48
+P8,Validasi,Banana: Fusi + bentuk NIR (15) + ExtraTrees,akurasi seimbang (leave-one-unit-out),0.7959866220735786,,,10,akurasi=0.821; F1-makro=0.790; unit=10; kelas=3; prevalensi mayoritas=0.48
+P8,Validasi,Carrot: MOS saja (3) + ExtraTrees,akurasi seimbang (leave-one-unit-out),0.7907407407407407,,,10,akurasi=0.800; F1-makro=0.796; unit=10; kelas=3; prevalensi mayoritas=0.50
+P8,Validasi,Carrot: NIR saja (6) + ExtraTrees,akurasi seimbang (leave-one-unit-out),0.6725925925925926,,,10,akurasi=0.689; F1-makro=0.681; unit=10; kelas=3; prevalensi mayoritas=0.50
+P8,Validasi,Carrot: Fusi MOS+NIR (9) + ExtraTrees,akurasi seimbang (leave-one-unit-out),0.8422222222222221,,,10,akurasi=0.844; F1-makro=0.845; unit=10; kelas=3; prevalensi mayoritas=0.50
+P8,Validasi,Carrot: Fusi + bentuk NIR (15) + ExtraTrees,akurasi seimbang (leave-one-unit-out),0.8496296296296295,,,10,akurasi=0.856; F1-makro=0.856; unit=10; kelas=3; prevalensi mayoritas=0.50
+P8,Validasi,Cucumber: MOS saja (3) + ExtraTrees,akurasi seimbang (leave-one-unit-out),0.4926739926739927,,,3,akurasi=0.714; F1-makro=0.484; unit=3; kelas=3; prevalensi mayoritas=0.50
+P8,Validasi,Cucumber: NIR saja (6) + ExtraTrees,akurasi seimbang (leave-one-unit-out),0.4249084249084249,,,3,akurasi=0.607; F1-makro=0.403; unit=3; kelas=3; prevalensi mayoritas=0.50
+P8,Validasi,Cucumber: Fusi MOS+NIR (9) + ExtraTrees,akurasi seimbang (leave-one-unit-out),0.5915750915750916,,,3,akurasi=0.857; F1-makro=0.581; unit=3; kelas=3; prevalensi mayoritas=0.50
+P8,Validasi,Cucumber: Fusi + bentuk NIR (15) + ExtraTrees,akurasi seimbang (leave-one-unit-out),0.5201465201465202,,,3,akurasi=0.750; F1-makro=0.509; unit=3; kelas=3; prevalensi mayoritas=0.50
+P8,Validasi,Mango: MOS saja (3) + ExtraTrees,akurasi seimbang (leave-one-unit-out),0.8212121212121213,,,10,akurasi=0.876; F1-makro=0.834; unit=10; kelas=3; prevalensi mayoritas=0.57
+P8,Validasi,Mango: NIR saja (6) + ExtraTrees,akurasi seimbang (leave-one-unit-out),0.4517316017316017,,,10,akurasi=0.639; F1-makro=0.434; unit=10; kelas=3; prevalensi mayoritas=0.57
+P8,Validasi,Mango: Fusi MOS+NIR (9) + ExtraTrees,akurasi seimbang (leave-one-unit-out),0.7259740259740259,,,10,akurasi=0.835; F1-makro=0.741; unit=10; kelas=3; prevalensi mayoritas=0.57
+P8,Validasi,Mango: Fusi + bentuk NIR (15) + ExtraTrees,akurasi seimbang (leave-one-unit-out),0.6246753246753246,,,10,akurasi=0.773; F1-makro=0.636; unit=10; kelas=3; prevalensi mayoritas=0.57
+P8,Validasi,Orange: MOS saja (3) + ExtraTrees,akurasi seimbang (leave-one-unit-out),0.49747474747474746,,,10,akurasi=0.966; F1-makro=0.491; unit=10; kelas=2; prevalensi mayoritas=0.97
+P8,Validasi,Orange: NIR saja (6) + ExtraTrees,akurasi seimbang (leave-one-unit-out),0.8308080808080808,,,10,akurasi=0.985; F1-makro=0.860; unit=10; kelas=2; prevalensi mayoritas=0.97
+P8,Validasi,Orange: Fusi MOS+NIR (9) + ExtraTrees,akurasi seimbang (leave-one-unit-out),0.7424242424242424,,,10,akurasi=0.971; F1-makro=0.742; unit=10; kelas=2; prevalensi mayoritas=0.97
+P8,Validasi,Orange: Fusi + bentuk NIR (15) + ExtraTrees,akurasi seimbang (leave-one-unit-out),0.7474747474747474,,,10,akurasi=0.980; F1-makro=0.795; unit=10; kelas=2; prevalensi mayoritas=0.97
+P8,Validasi,rata-rata 10 produk: MOS saja (3),akurasi seimbang,0.6900718396785912,0.565082034797482,0.8247068516920936,6,CI bootstrap antar produk
+P8,Validasi,rata-rata 10 produk: NIR saja (6),akurasi seimbang,0.6017190816364553,0.48430510471160876,0.7142048098105893,6,CI bootstrap antar produk
+P8,Validasi,rata-rata 10 produk: Fusi MOS+NIR (9),akurasi seimbang,0.7355617842057396,0.6573499869695522,0.8082744771331726,6,CI bootstrap antar produk
+P8,Validasi,rata-rata 10 produk: Fusi + bentuk NIR (15),akurasi seimbang,0.6945076058879524,0.5936204039862576,0.7788285291943827,6,CI bootstrap antar produk
+P8,Konvolusi & filter,gas→waktu NIR: interpolasi linear,akurasi seimbang rata-rata (fusi 9 fitur),0.7390185743291964,0.6591531232994647,0.8144729699983322,6,
+P8,Konvolusi & filter,gas→waktu NIR: nilai terdekat ≤30 mnt,akurasi seimbang rata-rata (fusi 9 fitur),0.743459852975141,0.6591534137661854,0.8240960797120217,6,
+P1,Analisis data awal,"Hampel w=11,k=4",spike per 1000 titik (median antar potongan),121.51924651924654,82.92383292383293,142.85421785421786,12,
+P1,Analisis data awal,std(diff)/sqrt2 / mean,derau relatif (median),0.01578700212199592,,,12,
+P1,Analisis data awal,|x_akhir - x_awal| / mean,drift relatif sepanjang rekaman (median),0.5843372850071511,,,12,
+P1,Analisis data awal,jumlah baris,baris data (12 potongan x 2220 menit),26640.0,,,26640,
+P1,Konvolusi & filter,Mentah,MAE selisih waktu transisi (menit),181.0,130.55416666666667,225.59374999999994,12,leave-one-cut-out; 3 batas kelas/potongan; CI bootstrap antar potongan
+P1,Konvolusi & filter,Mentah,bias selisih waktu transisi (menit; + = terlambat),28.257142857142856,-46.94513888888889,99.45833333333326,12,
+P1,Konvolusi & filter,Mentah,kelambatan efektif pada langkah sintetis (menit),0.0,,,1,"titik 50% langkah logistik, pusat 600 mnt"
+P1,Konvolusi & filter,Mentah,gain derau (std keluaran / std derau putih),1.0215582065468625,,,1,
+P1,Validasi,Mentah,RMSE log10 TVC (LOCO),0.409703777980754,,,12,
+P1,Validasi,Mentah,akurasi kelas kualitas dari TVC terprediksi (LOCO),0.7185435435435438,,,12,
+P1,Konvolusi & filter,MA-15 kausal,MAE selisih waktu transisi (menit),183.31428571428572,132.60034722222224,227.3645833333333,12,leave-one-cut-out; 3 batas kelas/potongan; CI bootstrap antar potongan
+P1,Konvolusi & filter,MA-15 kausal,bias selisih waktu transisi (menit; + = terlambat),41.25714285714286,-33.53854166666665,114.11527777777773,12,
+P1,Konvolusi & filter,MA-15 kausal,kelambatan efektif pada langkah sintetis (menit),7.0,,,1,"titik 50% langkah logistik, pusat 600 mnt"
+P1,Konvolusi & filter,MA-15 kausal,gain derau (std keluaran / std derau putih),0.26806730070353746,,,1,
+P1,Validasi,MA-15 kausal,RMSE log10 TVC (LOCO),0.4229413662687565,,,12,
+P1,Validasi,MA-15 kausal,akurasi kelas kualitas dari TVC terprediksi (LOCO),0.7148273273273272,,,12,
+P1,Konvolusi & filter,Butterworth-3 kausal,MAE selisih waktu transisi (menit),176.88571428571427,123.82847222222222,224.75138888888887,12,leave-one-cut-out; 3 batas kelas/potongan; CI bootstrap antar potongan
+P1,Konvolusi & filter,Butterworth-3 kausal,bias selisih waktu transisi (menit; + = terlambat),41.17142857142857,-34.145833333333336,111.83333333333333,12,
+P1,Konvolusi & filter,Butterworth-3 kausal,kelambatan efektif pada langkah sintetis (menit),17.0,,,1,"titik 50% langkah logistik, pusat 600 mnt"
+P1,Konvolusi & filter,Butterworth-3 kausal,gain derau (std keluaran / std derau putih),0.20303950853609679,,,1,
+P1,Validasi,Butterworth-3 kausal,RMSE log10 TVC (LOCO),0.4035552713858515,,,12,
+P1,Validasi,Butterworth-3 kausal,akurasi kelas kualitas dari TVC terprediksi (LOCO),0.7236486486486488,,,12,
+P1,Konvolusi & filter,MA-15 pusat,MAE selisih waktu transisi (menit),194.54285714285714,137.13125,246.9208333333333,12,leave-one-cut-out; 3 batas kelas/potongan; CI bootstrap antar potongan
+P1,Konvolusi & filter,MA-15 pusat,bias selisih waktu transisi (menit; + = terlambat),28.485714285714284,-51.87222222222222,104.61388888888885,12,
+P1,Konvolusi & filter,MA-15 pusat,kelambatan efektif pada langkah sintetis (menit),0.0,,,1,"titik 50% langkah logistik, pusat 600 mnt"
+P1,Konvolusi & filter,MA-15 pusat,gain derau (std keluaran / std derau putih),0.26939371810420143,,,1,
+P1,Validasi,MA-15 pusat,RMSE log10 TVC (LOCO),0.4344254145870607,,,12,
+P1,Validasi,MA-15 pusat,akurasi kelas kualitas dari TVC terprediksi (LOCO),0.7022897897897898,,,12,
+P1,Konvolusi & filter,Median-15,MAE selisih waktu transisi (menit),183.31428571428572,135.15416666666667,225.30555555555554,12,leave-one-cut-out; 3 batas kelas/potongan; CI bootstrap antar potongan
+P1,Konvolusi & filter,Median-15,bias selisih waktu transisi (menit; + = terlambat),30.17142857142857,-42.865972222222226,101.86388888888887,12,
+P1,Konvolusi & filter,Median-15,kelambatan efektif pada langkah sintetis (menit),0.0,,,1,"titik 50% langkah logistik, pusat 600 mnt"
+P1,Konvolusi & filter,Median-15,gain derau (std keluaran / std derau putih),0.3118308448323991,,,1,
+P1,Validasi,Median-15,RMSE log10 TVC (LOCO),0.42631032768466004,,,12,
+P1,Validasi,Median-15,akurasi kelas kualitas dari TVC terprediksi (LOCO),0.7125375375375375,,,12,
+P1,Konvolusi & filter,SG-61/2,MAE selisih waktu transisi (menit),184.88571428571427,134.7701388888889,230.97430555555553,12,leave-one-cut-out; 3 batas kelas/potongan; CI bootstrap antar potongan
+P1,Konvolusi & filter,SG-61/2,bias selisih waktu transisi (menit; + = terlambat),35.05714285714286,-37.72847222222222,105.4708333333332,12,
+P1,Konvolusi & filter,SG-61/2,kelambatan efektif pada langkah sintetis (menit),0.0,,,1,"titik 50% langkah logistik, pusat 600 mnt"
+P1,Konvolusi & filter,SG-61/2,gain derau (std keluaran / std derau putih),0.19043159331075268,,,1,
+P1,Validasi,SG-61/2,RMSE log10 TVC (LOCO),0.4255197541714133,,,12,
+P1,Validasi,SG-61/2,akurasi kelas kualitas dari TVC terprediksi (LOCO),0.7124624624624626,,,12,
+P1,Konvolusi & filter,Butterworth-3 fase-nol,MAE selisih waktu transisi (menit),188.9142857142857,136.94270833333334,236.25138888888887,12,leave-one-cut-out; 3 batas kelas/potongan; CI bootstrap antar potongan
+P1,Konvolusi & filter,Butterworth-3 fase-nol,bias selisih waktu transisi (menit; + = terlambat),46.17142857142857,-38.28020833333334,126.1472222222222,12,
+P1,Konvolusi & filter,Butterworth-3 fase-nol,kelambatan efektif pada langkah sintetis (menit),1.0,,,1,"titik 50% langkah logistik, pusat 600 mnt"
+P1,Konvolusi & filter,Butterworth-3 fase-nol,gain derau (std keluaran / std derau putih),0.18426084726093767,,,1,
+P1,Validasi,Butterworth-3 fase-nol,RMSE log10 TVC (LOCO),0.4348328179905306,,,12,
+P1,Validasi,Butterworth-3 fase-nol,akurasi kelas kualitas dari TVC terprediksi (LOCO),0.709496996996997,,,12,
+P1,Konvolusi & filter,Rantai: Hampel+SG-41/2,MAE selisih waktu transisi (menit),182.28571428571428,130.1201388888889,230.94583333333333,12,leave-one-cut-out; 3 batas kelas/potongan; CI bootstrap antar potongan
+P1,Konvolusi & filter,Rantai: Hampel+SG-41/2,bias selisih waktu transisi (menit; + = terlambat),36.05714285714286,-30.378819444444453,102.47569444444443,12,
+P1,Konvolusi & filter,Rantai: Hampel+SG-41/2,kelambatan efektif pada langkah sintetis (menit),0.0,,,1,"titik 50% langkah logistik, pusat 600 mnt"
+P1,Konvolusi & filter,Rantai: Hampel+SG-41/2,gain derau (std keluaran / std derau putih),0.23646252579698923,,,1,
+P1,Validasi,Rantai: Hampel+SG-41/2,RMSE log10 TVC (LOCO),0.4175190700472979,,,12,
+P1,Validasi,Rantai: Hampel+SG-41/2,akurasi kelas kualitas dari TVC terprediksi (LOCO),0.713963963963964,,,12,
+P1,Konvolusi & filter,Rantai: Hampel+BW fase-nol,MAE selisih waktu transisi (menit),184.31428571428572,130.4715277777778,231.2298611111111,12,leave-one-cut-out; 3 batas kelas/potongan; CI bootstrap antar potongan
+P1,Konvolusi & filter,Rantai: Hampel+BW fase-nol,bias selisih waktu transisi (menit; + = terlambat),29.857142857142858,-48.04652777777777,103.56458333333329,12,
+P1,Konvolusi & filter,Rantai: Hampel+BW fase-nol,kelambatan efektif pada langkah sintetis (menit),1.0,,,1,"titik 50% langkah logistik, pusat 600 mnt"
+P1,Konvolusi & filter,Rantai: Hampel+BW fase-nol,gain derau (std keluaran / std derau putih),0.17804316915984375,,,1,
+P1,Validasi,Rantai: Hampel+BW fase-nol,RMSE log10 TVC (LOCO),0.4241647062218716,,,12,
+P1,Validasi,Rantai: Hampel+BW fase-nol,akurasi kelas kualitas dari TVC terprediksi (LOCO),0.7140765765765766,,,12,
+P3,Analisis data awal,cek integritas,porsi nol pada t=0 (artefak awal akuisisi),0.7353174603174604,,,2520,
+P3,Analisis data awal,cek integritas,porsi nol di t>0 (dropout),0.017217444391357434,,,753480,
+P3,Analisis data awal,"Hampel w=9,k=6,lantai 2 LSB",spike per 1000 titik,0.06481481481481481,,,756000,
+P3,Analisis data awal,run label kelipatan 3,struktur augmentasi triplet terdeteksi (1=ya),1.0,,,420,jarak L1 rata2 dalam triplet 1.02 vs antar-triplet 7.96; unit validasi = triplet (140 grup)
+P3,Validasi,tanpa kompensasi (LogReg),"akurasi biner, jendela 3 s",0.5398809523809525,0.5125,0.5630952380952381,20,"StratifiedGroupKFold 5x4, grup=triplet"
+P3,Validasi,kompensasi orde-1 (tau dari CV dalam),"akurasi biner, jendela 3 s",0.5517857142857143,0.5339285714285714,0.5684523809523808,20,tau modus=40 s
+P3,Validasi,tanpa kompensasi (LogReg),"akurasi biner, jendela 5 s",0.5422619047619047,0.5160714285714286,0.5648809523809525,20,"StratifiedGroupKFold 5x4, grup=triplet"
+P3,Validasi,kompensasi orde-1 (tau dari CV dalam),"akurasi biner, jendela 5 s",0.5458333333333333,0.5214285714285715,0.5666666666666667,20,tau modus=40 s
+P3,Validasi,tanpa kompensasi (LogReg),"akurasi biner, jendela 8 s",0.5226190476190478,0.5,0.543452380952381,20,"StratifiedGroupKFold 5x4, grup=triplet"
+P3,Validasi,kompensasi orde-1 (tau dari CV dalam),"akurasi biner, jendela 8 s",0.5375,0.5119047619047619,0.5613095238095237,20,tau modus=40 s
+P3,Validasi,tanpa kompensasi (LogReg),"akurasi biner, jendela 10 s",0.5202380952380954,0.4904761904761904,0.5458333333333334,20,"StratifiedGroupKFold 5x4, grup=triplet"
+P3,Validasi,kompensasi orde-1 (tau dari CV dalam),"akurasi biner, jendela 10 s",0.530357142857143,0.5011755952380951,0.5595386904761904,20,tau modus=40 s
+P3,Validasi,tanpa kompensasi (LogReg),"akurasi biner, jendela 15 s",0.5351190476190476,0.5047619047619047,0.5642857142857144,20,"StratifiedGroupKFold 5x4, grup=triplet"
+P3,Validasi,kompensasi orde-1 (tau dari CV dalam),"akurasi biner, jendela 15 s",0.5279761904761904,0.49462797619047616,0.5577380952380953,20,tau modus=0 s
+P3,Validasi,tanpa kompensasi (LogReg),"akurasi biner, jendela 20 s",0.519047619047619,0.49107142857142855,0.5452529761904762,20,"StratifiedGroupKFold 5x4, grup=triplet"
+P3,Validasi,kompensasi orde-1 (tau dari CV dalam),"akurasi biner, jendela 20 s",0.525595238095238,0.49523809523809526,0.5565625,20,tau modus=40 s
+P3,Validasi,tanpa kompensasi (LogReg),"akurasi biner, jendela 25 s",0.5208333333333334,0.4886904761904763,0.5517857142857143,20,"StratifiedGroupKFold 5x4, grup=triplet"
+P3,Validasi,kompensasi orde-1 (tau dari CV dalam),"akurasi biner, jendela 25 s",0.5148809523809523,0.48452380952380947,0.544657738095238,20,tau modus=40 s
+P3,Validasi,tanpa kompensasi (LogReg),"akurasi biner, jendela 30 s",0.5011904761904763,0.47023809523809523,0.5339285714285714,20,"StratifiedGroupKFold 5x4, grup=triplet"
+P3,Validasi,kompensasi orde-1 (tau dari CV dalam),"akurasi biner, jendela 30 s",0.523809523809524,0.4946428571428572,0.5553571428571429,20,tau modus=40 s
+P3,Validasi,tanpa kompensasi (LogReg),"akurasi biner, jendela 45 s",0.5071428571428571,0.4708333333333333,0.5422619047619047,20,"StratifiedGroupKFold 5x4, grup=triplet"
+P3,Validasi,kompensasi orde-1 (tau dari CV dalam),"akurasi biner, jendela 45 s",0.49821428571428567,0.46547619047619043,0.5309523809523811,20,tau modus=0 s
+P3,Validasi,tanpa kompensasi (LogReg),"akurasi biner, jendela 60 s",0.49523809523809526,0.4583333333333333,0.530952380952381,20,"StratifiedGroupKFold 5x4, grup=triplet"
+P3,Validasi,kompensasi orde-1 (tau dari CV dalam),"akurasi biner, jendela 60 s",0.4809523809523809,0.4446428571428571,0.5172619047619047,20,tau modus=40 s
+P3,Validasi,tanpa kompensasi (LogReg),"akurasi biner, jendela 90 s",0.49345238095238103,0.4565476190476191,0.525610119047619,20,"StratifiedGroupKFold 5x4, grup=triplet"
+P3,Validasi,kompensasi orde-1 (tau dari CV dalam),"akurasi biner, jendela 90 s",0.4797619047619047,0.4470238095238095,0.5113095238095238,20,tau modus=0 s
+P3,Validasi,tanpa kompensasi (LogReg),"akurasi biner, jendela 120 s",0.4886904761904762,0.4511904761904761,0.5190625000000001,20,"StratifiedGroupKFold 5x4, grup=triplet"
+P3,Validasi,kompensasi orde-1 (tau dari CV dalam),"akurasi biner, jendela 120 s",0.5,0.47023809523809523,0.5273809523809524,20,tau modus=40 s
+P3,Validasi,tanpa kompensasi (LogReg),"akurasi biner, jendela 180 s",0.507142857142857,0.4666666666666666,0.5422619047619046,20,"StratifiedGroupKFold 5x4, grup=triplet"
+P3,Validasi,kompensasi orde-1 (tau dari CV dalam),"akurasi biner, jendela 180 s",0.5071428571428571,0.4761904761904761,0.5351190476190476,20,tau modus=0 s
+P3,Validasi,tanpa kompensasi (LogReg),"akurasi biner, jendela 300 s",0.47797619047619044,0.4392857142857142,0.5148958333333332,20,"StratifiedGroupKFold 5x4, grup=triplet"
+P3,Validasi,kompensasi orde-1 (tau dari CV dalam),"akurasi biner, jendela 300 s",0.5011904761904763,0.46011904761904754,0.5422619047619047,20,tau modus=40 s
+P3,Validasi,kompensasi + ExtraTrees,"akurasi biner, jendela 30 s",0.5357142857142858,0.5047619047619049,0.5636904761904763,20,
+P3,Validasi,TANPA pemisahan triplet (hanya perbandingan),"akurasi biner, jendela 30 s",0.5767857142857143,0.5607142857142857,0.5940476190476189,20,menunjukkan inflasi akibat kebocoran augmentasi; JANGAN dipakai sebagai hasil
+P3,Validasi,TANPA pemisahan triplet + ExtraTrees (hanya perbandingan),"akurasi biner, jendela 30 s",0.7583333333333333,0.7404761904761904,0.7773809523809524,10,inflasi kebocoran augmentasi; JANGAN dipakai sebagai hasil
+P3,Validasi,"1-NN gelombang penuh, CV dengan grup triplet","akurasi biner, 300 s",0.5246031746031745,0.46507936507936515,0.5801587301587303,15,
+P3,Validasi,"1-NN gelombang penuh, CV acak (bocor)","akurasi biner, 300 s",0.976984126984127,0.9658730158730158,0.9873015873015872,15,inflasi akibat triplet hampir duplikat
+P4,Analisis data awal,cek integritas,NaN / nilai ≤ 0,0.0,,,212800,
+P4,Analisis data awal,"Hampel w=9,k=8 pada log R",spike per 1000 titik,1.8796992481203008,,,212800,
+P4,Analisis data awal,MAD diff 300 titik awal,derau baseline relatif median (log R),0.0004690950518654165,,,56,
+P4,Analisis data awal,durasi rekaman,jam,31.666666666666668,,,3800,3800 titik x 30 s
+P4,Analisis data awal,SG derivatif + filter-cocok + korelasi silang,jumlah siklus paparan terdeteksi,33.0,,,3800,"dokumentasi: 36 kondisi (4 analit x 9 konsentrasi); terdeteksi dalam 5 blok berukuran [5, 9, 7, 9, 3]"
+P4,Analisis data awal,selang antar-onset dalam blok,rata-rata selang (titik; harapan 80 = 40 mnt),80.07142857142857,,,28,SD=2.19
+P4,Analisis data awal,raffinasi korelasi silang,|pergeseran| rata-rata onset (titik),1.4242424242424243,,,33,
+P4,Validasi,"Spearman(urutan dalam blok, amplitudo respons)",rata-rata antar blok (mendukung asumsi tangga naik),0.6440476190476191,,,5,"rho per blok: -0.20, 0.90, 0.89, 0.98, nan"
+P4,Validasi,KMeans k=2 pada arah respons,silhouette,0.43323708891676044,,,33,
+P4,Validasi,KMeans k=3 pada arah respons,silhouette,0.44896279360174346,,,33,
+P4,Validasi,KMeans k=4 pada arah respons,silhouette,0.30810457979424416,,,33,
+P4,Validasi,KMeans k=5 pada arah respons,silhouette,0.20866830861991825,,,33,
+P4,Validasi,KMeans k=6 pada arah respons,silhouette,0.193510125030816,,,33,
+P4,Validasi,KMeans k=3 vs id blok,Adjusted Rand Index,0.3813273340832396,,,33,blok = analit = waktu (terkonfound; tidak ada label analit sungguhan)
+P4,Validasi,LogReg leave-one-segment-out → id blok,akurasi (indikatif; blok terkonfound dengan waktu),0.7272727272727273,0.5757575757575758,0.8787878787878788,33,
+P4,Validasi,"Ridge[log amplitudo, blok] leave-one-segment-out",MAE log10 konsentrasi (terhadap tangga ASUMSI),0.20093981141702788,0.14282192286095946,0.2657133134704231,33,
+P4,Validasi,"Ridge[log amplitudo, blok] leave-one-segment-out",galat relatif konsentrasi rata-rata (terhadap tangga ASUMSI),0.5060590793018511,,,33,
+P7,Analisis data awal,cek integritas,NaN / baris duplikat,34.0,,,52535,
+P7,Analisis data awal,"Hampel w=9,k=8",spike per 1000 titik,14.10297896640335,,,52535,
+P7,Analisis data awal,|slope|*1500/mean,drift relatif dalam satu kondisi (median),1.3193437362258456,,,35,
+P7,Analisis data awal,skewness fitur,skewness median antar fitur (ekor berat → pakai log),1.920600185707382,,,10,
+P7,Validasi,"HistGB, latih bersih; uji noise=0, drift=0",RMSE NH3 (Gas A) (ppm),40.47058243566232,28.322778848933364,54.771781839660626,7,GroupKFold 7 (grup = kondisi campuran) – kondisi uji tidak pernah terlihat saat latih
+P7,Validasi,"HistGB, latih bersih; uji noise=0, drift=0",RMSE H2 (Gas B) (ppm),34.316317425953606,24.952274529291312,44.68711253090749,7,GroupKFold 7 (grup = kondisi campuran) – kondisi uji tidak pernah terlihat saat latih
+P7,Validasi,"konformal Mondrian 90%, latih bersih; uji noise=0, drift=0",cakupan empiris (rata-rata 2 keluaran),0.7882554487484535,0.6705736651755971,0.8941331969163416,7,
+P7,Validasi,"konformal Mondrian 90%, latih bersih; uji noise=0, drift=0","lebar interval rata-rata (ppm, rata-rata 2 keluaran)",98.8907817396565,84.80740389037896,113.97873614328445,7,
+P7,Validasi,"HistGB, latih bersih; uji noise=0.02, drift=0",RMSE NH3 (Gas A) (ppm),62.88178770611895,48.69487633701519,76.48424237610492,7,GroupKFold 7 (grup = kondisi campuran) – kondisi uji tidak pernah terlihat saat latih
+P7,Validasi,"HistGB, latih bersih; uji noise=0.02, drift=0",RMSE H2 (Gas B) (ppm),50.16624634130797,44.05478228515364,57.27864741994399,7,GroupKFold 7 (grup = kondisi campuran) – kondisi uji tidak pernah terlihat saat latih
+P7,Validasi,"konformal Mondrian 90%, latih bersih; uji noise=0.02, drift=0",cakupan empiris (rata-rata 2 keluaran),0.6657561625582946,0.5794161035500143,0.7548872180451127,7,
+P7,Validasi,"konformal Mondrian 90%, latih bersih; uji noise=0.02, drift=0","lebar interval rata-rata (ppm, rata-rata 2 keluaran)",99.99786387811994,85.32103080626247,114.92096702923153,7,
+P7,Validasi,"HistGB, latih bersih; uji noise=0.05, drift=0",RMSE NH3 (Gas A) (ppm),95.569325795138,87.18580904616358,102.8816767648287,7,GroupKFold 7 (grup = kondisi campuran) – kondisi uji tidak pernah terlihat saat latih
+P7,Validasi,"HistGB, latih bersih; uji noise=0.05, drift=0",RMSE H2 (Gas B) (ppm),79.31568252551631,74.28404928564802,86.08819409937819,7,GroupKFold 7 (grup = kondisi campuran) – kondisi uji tidak pernah terlihat saat latih
+P7,Validasi,"konformal Mondrian 90%, latih bersih; uji noise=0.05, drift=0",cakupan empiris (rata-rata 2 keluaran),0.4906348148853145,0.4263633767964214,0.5619282383173121,7,
+P7,Validasi,"konformal Mondrian 90%, latih bersih; uji noise=0.05, drift=0","lebar interval rata-rata (ppm, rata-rata 2 keluaran)",102.34785412806104,87.04728697216322,117.85772116176334,7,
+P7,Validasi,"HistGB, latih bersih; uji noise=0, drift=0.05",RMSE NH3 (Gas A) (ppm),95.51766648282937,56.63725852128006,134.38616763200574,7,GroupKFold 7 (grup = kondisi campuran) – kondisi uji tidak pernah terlihat saat latih
+P7,Validasi,"HistGB, latih bersih; uji noise=0, drift=0.05",RMSE H2 (Gas B) (ppm),68.02745037598761,42.55285395485271,95.68937044129626,7,GroupKFold 7 (grup = kondisi campuran) – kondisi uji tidak pernah terlihat saat latih
+P7,Validasi,"konformal Mondrian 90%, latih bersih; uji noise=0, drift=0.05",cakupan empiris (rata-rata 2 keluaran),0.5849053012277529,0.4249602645855144,0.7581990577710097,7,
+P7,Validasi,"konformal Mondrian 90%, latih bersih; uji noise=0, drift=0.05","lebar interval rata-rata (ppm, rata-rata 2 keluaran)",102.59151454162163,86.07495705822826,121.08947711159334,7,
+P7,Validasi,"HistGB, latih bersih; uji noise=0, drift=0.1",RMSE NH3 (Gas A) (ppm),113.0911239102259,67.34182651899357,158.84251647358502,7,GroupKFold 7 (grup = kondisi campuran) – kondisi uji tidak pernah terlihat saat latih
+P7,Validasi,"HistGB, latih bersih; uji noise=0, drift=0.1",RMSE H2 (Gas B) (ppm),80.94196039583576,47.471667129682224,117.48336038761333,7,GroupKFold 7 (grup = kondisi campuran) – kondisi uji tidak pernah terlihat saat latih
+P7,Validasi,"konformal Mondrian 90%, latih bersih; uji noise=0, drift=0.1",cakupan empiris (rata-rata 2 keluaran),0.5265251736937281,0.3638165032835253,0.7006300561530409,7,
+P7,Validasi,"konformal Mondrian 90%, latih bersih; uji noise=0, drift=0.1","lebar interval rata-rata (ppm, rata-rata 2 keluaran)",104.336978638825,87.96372298932415,122.7634111091068,7,
+P7,Validasi,"HistGB, latih bersih; uji noise=0.05, drift=0.1",RMSE NH3 (Gas A) (ppm),97.57832512884582,77.41189840437028,117.87487057982935,7,GroupKFold 7 (grup = kondisi campuran) – kondisi uji tidak pernah terlihat saat latih
+P7,Validasi,"HistGB, latih bersih; uji noise=0.05, drift=0.1",RMSE H2 (Gas B) (ppm),109.08262215493846,85.77320943504404,131.19166700243164,7,GroupKFold 7 (grup = kondisi campuran) – kondisi uji tidak pernah terlihat saat latih
+P7,Validasi,"konformal Mondrian 90%, latih bersih; uji noise=0.05, drift=0.1",cakupan empiris (rata-rata 2 keluaran),0.38750356904920524,0.3441757875701913,0.4325463976396688,7,
+P7,Validasi,"konformal Mondrian 90%, latih bersih; uji noise=0.05, drift=0.1","lebar interval rata-rata (ppm, rata-rata 2 keluaran)",97.53890440184075,81.55187878113959,116.17694923418904,7,
+P7,Validasi,"HistGB, latih augmentasi; uji noise=0, drift=0",RMSE NH3 (Gas A) (ppm),49.85902896078239,36.24356492355301,66.28784865693748,7,GroupKFold 7 (grup = kondisi campuran) – kondisi uji tidak pernah terlihat saat latih
+P7,Validasi,"HistGB, latih augmentasi; uji noise=0, drift=0",RMSE H2 (Gas B) (ppm),40.72386831663668,27.44560026812284,54.48604366122225,7,GroupKFold 7 (grup = kondisi campuran) – kondisi uji tidak pernah terlihat saat latih
+P7,Validasi,"konformal Mondrian 90%, latih augmentasi; uji noise=0, drift=0",cakupan empiris (rata-rata 2 keluaran),0.8190634814885315,0.6599314742552583,0.9302862377462644,7,
+P7,Validasi,"konformal Mondrian 90%, latih augmentasi; uji noise=0, drift=0","lebar interval rata-rata (ppm, rata-rata 2 keluaran)",135.57960496510202,110.65978343269312,161.2864640620315,7,
+P7,Validasi,"HistGB, latih augmentasi; uji noise=0.02, drift=0",RMSE NH3 (Gas A) (ppm),55.462240932963745,40.669836110692266,70.90235327519517,7,GroupKFold 7 (grup = kondisi campuran) – kondisi uji tidak pernah terlihat saat latih
+P7,Validasi,"HistGB, latih augmentasi; uji noise=0.02, drift=0",RMSE H2 (Gas B) (ppm),44.163403438257724,32.40644789348144,56.014641174780635,7,GroupKFold 7 (grup = kondisi campuran) – kondisi uji tidak pernah terlihat saat latih
+P7,Validasi,"konformal Mondrian 90%, latih augmentasi; uji noise=0.02, drift=0",cakupan empiris (rata-rata 2 keluaran),0.7859807747216142,0.632454554106786,0.9016151137337013,7,
+P7,Validasi,"konformal Mondrian 90%, latih augmentasi; uji noise=0.02, drift=0","lebar interval rata-rata (ppm, rata-rata 2 keluaran)",136.18799726158474,109.71867806636175,164.11203172146745,7,
+P7,Validasi,"HistGB, latih augmentasi; uji noise=0.05, drift=0",RMSE NH3 (Gas A) (ppm),70.16125604046437,53.86098564020566,84.71942183685643,7,GroupKFold 7 (grup = kondisi campuran) – kondisi uji tidak pernah terlihat saat latih
+P7,Validasi,"HistGB, latih augmentasi; uji noise=0.05, drift=0",RMSE H2 (Gas B) (ppm),55.151448370956224,46.281505336619375,64.15627233625126,7,GroupKFold 7 (grup = kondisi campuran) – kondisi uji tidak pernah terlihat saat latih
+P7,Validasi,"konformal Mondrian 90%, latih augmentasi; uji noise=0.05, drift=0",cakupan empiris (rata-rata 2 keluaran),0.7179404206719331,0.5717200437803369,0.8370990768059388,7,
+P7,Validasi,"konformal Mondrian 90%, latih augmentasi; uji noise=0.05, drift=0","lebar interval rata-rata (ppm, rata-rata 2 keluaran)",139.28539022025456,109.79442264004307,170.68108960016767,7,
+P7,Validasi,"HistGB, latih augmentasi; uji noise=0, drift=0.05",RMSE NH3 (Gas A) (ppm),67.08982104480897,46.470157129661416,87.06110249862614,7,GroupKFold 7 (grup = kondisi campuran) – kondisi uji tidak pernah terlihat saat latih
+P7,Validasi,"HistGB, latih augmentasi; uji noise=0, drift=0.05",RMSE H2 (Gas B) (ppm),48.41238082119771,33.14232488349502,62.810789422841474,7,GroupKFold 7 (grup = kondisi campuran) – kondisi uji tidak pernah terlihat saat latih
+P7,Validasi,"konformal Mondrian 90%, latih augmentasi; uji noise=0, drift=0.05",cakupan empiris (rata-rata 2 keluaran),0.7463310174169602,0.5980539164366612,0.8865656229180546,7,
+P7,Validasi,"konformal Mondrian 90%, latih augmentasi; uji noise=0, drift=0.05","lebar interval rata-rata (ppm, rata-rata 2 keluaran)",141.8627496402992,111.77107735632657,175.01397201212552,7,
+P7,Validasi,"HistGB, latih augmentasi; uji noise=0, drift=0.1",RMSE NH3 (Gas A) (ppm),77.93382575056371,53.923388809085374,100.18225064494118,7,GroupKFold 7 (grup = kondisi campuran) – kondisi uji tidak pernah terlihat saat latih
+P7,Validasi,"HistGB, latih augmentasi; uji noise=0, drift=0.1",RMSE H2 (Gas B) (ppm),57.3711306219637,39.05826603287265,77.54652745690295,7,GroupKFold 7 (grup = kondisi campuran) – kondisi uji tidak pernah terlihat saat latih
+P7,Validasi,"konformal Mondrian 90%, latih augmentasi; uji noise=0, drift=0.1",cakupan empiris (rata-rata 2 keluaran),0.6834491291519941,0.5239269058722755,0.8361842105263155,7,
+P7,Validasi,"konformal Mondrian 90%, latih augmentasi; uji noise=0, drift=0.1","lebar interval rata-rata (ppm, rata-rata 2 keluaran)",145.9719613386412,111.47457233984734,185.94612821485597,7,
+P7,Validasi,"HistGB, latih augmentasi; uji noise=0.05, drift=0.1",RMSE NH3 (Gas A) (ppm),79.9394552509975,67.97010088378285,92.87253540729596,7,GroupKFold 7 (grup = kondisi campuran) – kondisi uji tidak pernah terlihat saat latih
+P7,Validasi,"HistGB, latih augmentasi; uji noise=0.05, drift=0.1",RMSE H2 (Gas B) (ppm),69.3203629227147,54.223542243521386,84.36779095727054,7,GroupKFold 7 (grup = kondisi campuran) – kondisi uji tidak pernah terlihat saat latih
+P7,Validasi,"konformal Mondrian 90%, latih augmentasi; uji noise=0.05, drift=0.1",cakupan empiris (rata-rata 2 keluaran),0.6436566098791282,0.5616450937470259,0.7204149614542688,7,
+P7,Validasi,"konformal Mondrian 90%, latih augmentasi; uji noise=0.05, drift=0.1","lebar interval rata-rata (ppm, rata-rata 2 keluaran)",139.6814305389,110.42979400162417,170.40745197550598,7,
+P7,Validasi,TANPA pemisahan kondisi (acak per baris; hanya perbandingan),RMSE NH3 (Gas A) (ppm),9.884856559291428,9.474227464750514,10.388740727125029,5,bocor: baris bertetangga satu kondisi
+P7,Validasi,TANPA pemisahan kondisi (acak per baris; hanya perbandingan),RMSE H2 (Gas B) (ppm),8.763502617112234,8.529542421814899,9.07581169194326,5,bocor: baris bertetangga satu kondisi
+P7,Validasi,"Ridge (pembanding linear), uji bersih",RMSE NH3 (Gas A) (ppm),58.73258824537684,47.95653878983569,70.99731189410619,7,
+P7,Validasi,"Ridge (pembanding linear), uji bersih",RMSE H2 (Gas B) (ppm),52.41826917353107,38.923365992097686,64.7334399911501,7,
+P7,Validasi,HistGB bersih (OOF),R² NH3,0.8039309545822929,,,52535,
+P7,Validasi,HistGB bersih (OOF),R² H2,0.8663568301537856,,,52535,
+P5,Analisis data awal,cek integritas,NaN,0.0,,,44550,
+P5,Analisis data awal,cek integritas,porsi nilai tepat 0 (kemungkinan terpotong/clipping),0.0023120089786756452,,,44550,
+P5,Analisis data awal,z-robust > 6,pencilan per 1000 nilai,6.801346801346801,,,44550,
+P5,Analisis data awal,cek integritas,sensor mati (std=0),0.0,,,30,
+P5,Validasi,Mentah (450) + LDA(shrinkage),akurasi (3 lipatan blok-kontigu per kelas),0.98989898989899,0.9696969696969697,1.0,3,11 kelas x 9 sampel; n lipatan kecil -> CI kasar
+P5,Validasi,Mentah (450) + SVM-linear,akurasi (3 lipatan blok-kontigu per kelas),0.9393939393939394,0.8787878787878788,1.0,3,11 kelas x 9 sampel; n lipatan kecil -> CI kasar
+P5,Validasi,Mentah (450) + kNN-3,akurasi (3 lipatan blok-kontigu per kelas),0.8282828282828283,0.6363636363636364,0.9393939393939394,3,11 kelas x 9 sampel; n lipatan kecil -> CI kasar
+P5,Validasi,Turunan beda-hingga (420) + LDA(shrinkage),akurasi (3 lipatan blok-kontigu per kelas),0.98989898989899,0.9696969696969697,1.0,3,11 kelas x 9 sampel; n lipatan kecil -> CI kasar
+P5,Validasi,Turunan beda-hingga (420) + SVM-linear,akurasi (3 lipatan blok-kontigu per kelas),0.98989898989899,0.9696969696969697,1.0,3,11 kelas x 9 sampel; n lipatan kecil -> CI kasar
+P5,Validasi,Turunan beda-hingga (420) + kNN-3,akurasi (3 lipatan blok-kontigu per kelas),0.9595959595959597,0.8787878787878788,1.0,3,11 kelas x 9 sampel; n lipatan kecil -> CI kasar
+P5,Validasi,Turunan SG-5/2 (450) + LDA(shrinkage),akurasi (3 lipatan blok-kontigu per kelas),0.98989898989899,0.9696969696969697,1.0,3,11 kelas x 9 sampel; n lipatan kecil -> CI kasar
+P5,Validasi,Turunan SG-5/2 (450) + SVM-linear,akurasi (3 lipatan blok-kontigu per kelas),0.98989898989899,0.9696969696969697,1.0,3,11 kelas x 9 sampel; n lipatan kecil -> CI kasar
+P5,Validasi,Turunan SG-5/2 (450) + kNN-3,akurasi (3 lipatan blok-kontigu per kelas),0.9494949494949495,0.8484848484848485,1.0,3,11 kelas x 9 sampel; n lipatan kecil -> CI kasar
+P5,Validasi,"DFT sumbu tegangan, 8 bin (240) + LDA(shrinkage)",akurasi (3 lipatan blok-kontigu per kelas),0.9797979797979798,0.9393939393939394,1.0,3,11 kelas x 9 sampel; n lipatan kecil -> CI kasar
+P5,Validasi,"DFT sumbu tegangan, 8 bin (240) + SVM-linear",akurasi (3 lipatan blok-kontigu per kelas),1.0,1.0,1.0,3,11 kelas x 9 sampel; n lipatan kecil -> CI kasar
+P5,Validasi,"DFT sumbu tegangan, 8 bin (240) + kNN-3",akurasi (3 lipatan blok-kontigu per kelas),0.9797979797979798,0.9393939393939394,1.0,3,11 kelas x 9 sampel; n lipatan kecil -> CI kasar
+P5,Validasi,DFT + DC (270) + LDA(shrinkage),akurasi (3 lipatan blok-kontigu per kelas),0.98989898989899,0.9696969696969697,1.0,3,11 kelas x 9 sampel; n lipatan kecil -> CI kasar
+P5,Validasi,DFT + DC (270) + SVM-linear,akurasi (3 lipatan blok-kontigu per kelas),0.98989898989899,0.9696969696969697,1.0,3,11 kelas x 9 sampel; n lipatan kecil -> CI kasar
+P5,Validasi,DFT + DC (270) + kNN-3,akurasi (3 lipatan blok-kontigu per kelas),0.9595959595959597,0.8787878787878788,1.0,3,11 kelas x 9 sampel; n lipatan kecil -> CI kasar
+P5,Validasi,Mentah (450) + LDA(shrinkage),akurasi acak-berstrata 3x5 (pembanding),1.0,1.0,1.0,15,
+P5,Validasi,Turunan beda-hingga (420) + LDA(shrinkage),akurasi acak-berstrata 3x5 (pembanding),1.0,1.0,1.0,15,
+P5,Validasi,Turunan SG-5/2 (450) + LDA(shrinkage),akurasi acak-berstrata 3x5 (pembanding),1.0,1.0,1.0,15,
+P5,Validasi,"DFT sumbu tegangan, 8 bin (240) + LDA(shrinkage)",akurasi acak-berstrata 3x5 (pembanding),1.0,1.0,1.0,15,
+P5,Validasi,DFT + DC (270) + LDA(shrinkage),akurasi acak-berstrata 3x5 (pembanding),1.0,1.0,1.0,15,
+P2,Analisis data awal,cek integritas,jumlah sampel valid (berkas),420.0,,,420,berkas terlalu pendek/ rusak dilewati: 0; baris NaN: 0
+P2,Analisis data awal,kuantisasi,porsi nilai gas bilangan bulat (resolusi 1 LSB ADC),1.0,,,201600,
+P2,Analisis data awal,saturasi,porsi nilai gas = 1023 (saturasi ADC 10-bit),9.92063492063492e-06,,,201600,
+P2,Analisis data awal,"Hampel w=7,k=5,lantai 2 LSB",spike per 1000 titik (kanal gas),4.04265873015873,,,201600,
+P2,Analisis data awal,|d hum| > 10 %RH,porsi lompatan kelembapan antar-sampel,0.00044390637610976593,,,25200,
+P2,Validasi,Domain waktu + LogReg,"akurasi 7 kelas (GroupKFold 5, blok urutan akuisisi)",0.8271280890313804,0.7868424908424908,0.8736348576251055,5,64 fitur; CI bootstrap antar-lipatan (n lipatan kecil -> CI kasar)
+P2,Validasi,Domain waktu + ExtraTrees,"akurasi 7 kelas (GroupKFold 5, blok urutan akuisisi)",0.9152370295287809,0.8658463660949641,0.9527890773725799,5,64 fitur; CI bootstrap antar-lipatan (n lipatan kecil -> CI kasar)
+P2,Validasi,Deskriptor Fourier + LogReg,"akurasi 7 kelas (GroupKFold 5, blok urutan akuisisi)",0.46218743088145764,0.394960802437438,0.5294140593254774,5,64 fitur; CI bootstrap antar-lipatan (n lipatan kecil -> CI kasar)
+P2,Validasi,Deskriptor Fourier + ExtraTrees,"akurasi 7 kelas (GroupKFold 5, blok urutan akuisisi)",0.5770288679220008,0.4957789873677724,0.6582787484762292,5,64 fitur; CI bootstrap antar-lipatan (n lipatan kecil -> CI kasar)
+P2,Validasi,Fitur integral + LogReg,"akurasi 7 kelas (GroupKFold 5, blok urutan akuisisi)",0.5128556574131544,0.47832967032967033,0.5506298252742787,5,40 fitur; CI bootstrap antar-lipatan (n lipatan kecil -> CI kasar)
+P2,Validasi,Fitur integral + ExtraTrees,"akurasi 7 kelas (GroupKFold 5, blok urutan akuisisi)",0.6805687136918344,0.6531820204717402,0.7079554069119286,5,40 fitur; CI bootstrap antar-lipatan (n lipatan kecil -> CI kasar)
+P2,Validasi,Semua fitur + LogReg,"akurasi 7 kelas (GroupKFold 5, blok urutan akuisisi)",0.8067166299770931,0.7516776556776558,0.8639534064743328,5,168 fitur; CI bootstrap antar-lipatan (n lipatan kecil -> CI kasar)
+P2,Validasi,Semua fitur + ExtraTrees,"akurasi 7 kelas (GroupKFold 5, blok urutan akuisisi)",0.9059544453920724,0.8692288521447399,0.9438082437676097,5,168 fitur; CI bootstrap antar-lipatan (n lipatan kecil -> CI kasar)
+P2,Validasi,Semua fitur + Ridge,MAE kode kadar (satuan kode S000..S100),17.385288871759194,14.615358240292153,20.360277215243716,5,
+P2,Validasi,"kuantisasi q=1 LSB, tanpa dither","akurasi (LogReg, semua fitur)",0.8067166299770931,0.7659905478579393,0.8448439371410115,10,
+P2,Validasi,"kuantisasi q=1 LSB, dither TPDF","akurasi (LogReg, semua fitur)",0.7877873225244213,0.7417303070761014,0.8329071515644046,10,
+P2,Validasi,"kuantisasi q=4 LSB, tanpa dither","akurasi (LogReg, semua fitur)",0.7776880835539918,0.7232451982799809,0.8327280997480104,10,
+P2,Validasi,"kuantisasi q=4 LSB, dither TPDF","akurasi (LogReg, semua fitur)",0.773122037112285,0.7116406035992991,0.8337996167316362,10,
+P2,Validasi,"kuantisasi q=8 LSB, tanpa dither","akurasi (LogReg, semua fitur)",0.7587394206768445,0.7136758755263429,0.8022343101839242,10,
+P2,Validasi,"kuantisasi q=8 LSB, dither TPDF","akurasi (LogReg, semua fitur)",0.7782415349786337,0.7293571906354516,0.8268671794276427,10,
+P2,Validasi,"kuantisasi q=16 LSB, tanpa dither","akurasi (LogReg, semua fitur)",0.7395457756384209,0.6908257045812104,0.7850457537586347,10,
+P2,Validasi,"kuantisasi q=16 LSB, dither TPDF","akurasi (LogReg, semua fitur)",0.7537431521478657,0.7099539385847796,0.7970869155901662,10,
+P2,Validasi,"kuantisasi q=32 LSB, tanpa dither","akurasi (LogReg, semua fitur)",0.7190546146255208,0.6452142060837713,0.7860404880234217,10,
+P2,Validasi,"kuantisasi q=32 LSB, dither TPDF","akurasi (LogReg, semua fitur)",0.7221432456206938,0.6638180584889849,0.7821909792767168,10,
+P2,Validasi,"kuantisasi q=64 LSB, tanpa dither","akurasi (LogReg, semua fitur)",0.6776518315762525,0.6343143302180685,0.7257875219728126,10,
+P2,Validasi,"kuantisasi q=64 LSB, dither TPDF","akurasi (LogReg, semua fitur)",0.6851255378780776,0.6223010033444817,0.7485304514529219,10,
+P2,Validasi,"Domain waktu, q=16 LSB, tanpa dither",akurasi (LogReg),0.8071999321280101,0.7613170568561872,0.8348413953647598,5,
+P2,Validasi,"Domain waktu, q=16 LSB, dither TPDF",akurasi (LogReg),0.8219354710033298,0.7541831501831503,0.8708470811323311,5,
+P2,Validasi,"Deskriptor Fourier, q=16 LSB, tanpa dither",akurasi (LogReg),0.44019100606829176,0.37986292834890967,0.4981988619534333,5,
+P2,Validasi,"Deskriptor Fourier, q=16 LSB, dither TPDF",akurasi (LogReg),0.2929497851464532,0.24067139686806485,0.33411541542569567,5,
+P2,Validasi,"Fitur integral, q=16 LSB, tanpa dither",akurasi (LogReg),0.45320432892314244,0.42971810797897747,0.4748931328728159,5,
+P2,Validasi,"Fitur integral, q=16 LSB, dither TPDF",akurasi (LogReg),0.39746218890144125,0.35708123652048884,0.4372656875834446,5,
