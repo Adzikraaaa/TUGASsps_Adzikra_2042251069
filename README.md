@@ -24,5 +24,5 @@ python gui/GUI_Olah_dataset.py
 # uji (Rust diperlukan untuk uji kesetaraan; tanpa biner Rust uji itu dilewati):
 cd rust_core && cargo build --release && cd .. && pytest -q
 ```
-Dataset mentah **tidak** disertakan (ukuran besar); letakkan sendiri di folder `Datasets`.
+
 
