@@ -26,9 +26,3 @@ cd rust_core && cargo build --release && cd .. && pytest -q
 ```
 Dataset mentah **tidak** disertakan (ukuran besar); letakkan sendiri di folder `Datasets`.
 
-## Status yang jujur
-- Uji unit Python lulus (dijalankan dengan pelari mini saat penulisan; `pytest -q` belum pernah dijalankan).
-- **Kode Rust belum pernah dikompilasi dan uji kesetaraan Python–Rust belum dijalankan.**
-- GUI hanya lolos pengecekan sintaks dan uji fungsi pembantu; jendelanya belum pernah dibuka.
-- Temuan negatif dilaporkan apa adanya (mis. P3 bahan peledak: akurasi ≈ acak setelah triplet augmentasi dipisah).
-Rincian ada di `laporan/laporan.pdf` dan `hasil/RINGKASAN.md`.
